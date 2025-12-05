@@ -1,0 +1,45 @@
+@import "tailwindcss";
+@import "../src/assets/css/font.css";
+
+:root {
+  font-family: "OpenSans-Light";
+  font-weight: 300;
+  font-size: 16px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+a {
+  font-family: "OpenSans-Regular";
+  font-size: 16px;
+  text-decoration: none;
+}
+a:hover {
+  color: #000;
+}
+
+body {
+  margin: 0;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+.page-section {
+  margin: 150px 0;
+}
+.color-section {
+  background: #fbf8f4;
+  padding: 60px 0;
+
+}
+.section-title {
+  font-family: "OpenSans-Regular";
+  font-size: 40px;
+  margin: 60px 0;
+  text-align: center;
+
+}
